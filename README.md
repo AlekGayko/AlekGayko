@@ -1,21 +1,31 @@
-# About Me
-Hi there, I'm Alek!
+<p>
+  <a href="https://github.com/alekgayko">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=alekgayko&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126440830%3Fu%3D7461c875f7dc19826ef25788d2aaa82613a103d1%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=alekgayko&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126440830%3Fu%3D7461c875f7dc19826ef25788d2aaa82613a103d1%26v%3D4&amp;mode=light" alt="alekgayko — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-- Computer science graduate from the University of Adelaide
-- Passionate about learning new technologies<br>
+<p>
+  <a href="https://github.com/alekgayko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@alekgayko" height="32"></picture></a>
+  <a href="https://github.com/AlekGayko/SandalBotV2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SandalBotV2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SandalBotV2&amp;mode=light" alt="SandalBotV2" height="32"></picture></a>
+  <a href="https://github.com/alekgayko?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alekgayko&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-## Featured Project
-[SandalBotV2](https://github.com/AlekGayko/sandalbotv2)
-[SandalBotWebsite](https://github.com/AlekGayko?tab=repositories)
-[Sunday-League-Fantasy]()
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=alekgayko&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=alekgayko&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
+<p>
+  <a href="https://github.com/AlekGayko/SandalBotWebsite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=0&amp;r=SandalBotWebsite&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=0&amp;r=SandalBotWebsite&amp;mode=light" alt="SandalBotWebsite" width="49%"></picture></a>&nbsp;<a href="https://github.com/AlekGayko/SandalBotV2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=1&amp;r=SandalBotV2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=1&amp;r=SandalBotV2&amp;mode=light" alt="SandalBotV2" width="49%"></picture></a>
+</p>
 
-## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aleksander-gayko-609471265/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aleksander.gayko@gmail.com) 
+<p>
+  <a href="https://github.com/AlekGayko/PSO_Visualiser"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=2&amp;r=PSO_Visualiser&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=2&amp;r=PSO_Visualiser&amp;mode=light" alt="PSO_Visualiser" width="49%"></picture></a>&nbsp;<a href="https://github.com/AlekGayko/TSPSolver"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=3&amp;r=TSPSolver&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alekgayko&amp;skin=blueprint-cad&amp;i=3&amp;r=TSPSolver&amp;mode=light" alt="TSPSolver" width="49%"></picture></a>
+</p>
 
-# Tech Stack
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-# GitHub Stats
-![](https://github-readme-stats.shion.dev/api?username=AlekGayko&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=AlekGayko&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AlekGayko&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=alekgayko&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=alekgayko&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/alekgayko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=alekgayko&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=alekgayko&amp;skin=blueprint-cad&amp;mode=light" alt="alekgayko's contribution space shooter" width="100%"></picture></a>
+</p>
